@@ -60,7 +60,7 @@ y seguirá expandiéndose.
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 
-¿Te interesa la beta? Abre un issue en este repositorio.
+La beta: próximamente.
 
 ## Licencia
 
