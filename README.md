@@ -51,6 +51,13 @@ This demo shows the problem, results and two runnable
 samples. The complete version contains the full methodology; it is
 not detailed here.
 
+## Other demos
+- [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
+- [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
+- [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
+
+Interested in the complete version? Open an issue in this repository.
+
 ## License
 
 No license is granted for this demo: all rights reserved.
