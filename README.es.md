@@ -5,7 +5,7 @@
 Metodología de trabajo para un agente de IA que programa en Rust.
 Este repositorio es una demostración: muestra el problema y
 resultados medibles con proyectos de muestra ejecutables.
-La metodología completa no está incluida.
+La beta no está incluida.
 
 ## El problema
 
@@ -49,18 +49,18 @@ límites.
 - Comparar resultados exige una salida determinista o comparable.
 - No garantiza rendimiento ni ausencia de fallos.
 
-## Demostración frente a versión completa
+## Demostración frente a la beta
 
 Esta demo muestra el problema, resultados y dos
-muestras ejecutables. La versión completa contiene la metodología
-entera; no se detalla aquí.
+muestras ejecutables. La beta contiene la metodología; no se detalla aquí
+y seguirá expandiéndose.
 
 ## Otras demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 
-¿Te interesa la versión completa? Abre un issue en este repositorio.
+¿Te interesa la beta? Abre un issue en este repositorio.
 
 ## Licencia
 
