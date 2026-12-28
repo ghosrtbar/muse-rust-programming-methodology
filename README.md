@@ -3,8 +3,7 @@
 [Español](README.es.md)
 
 A working methodology for an AI agent programming in Rust. This
-repository is a demonstration: it shows the problem and measurable results with runnable sample projects. The complete
-methodology is not included.
+repository is a demonstration: it shows the problem and measurable results with runnable sample projects. The beta is not included.
 
 ## The problem
 
@@ -45,18 +44,18 @@ figures and limits.
 - Comparing results requires deterministic or comparable output.
 - It guarantees neither performance nor absence of failures.
 
-## Demo vs. complete version
+## Demo vs. beta
 
 This demo shows the problem, results and two runnable
-samples. The complete version contains the full methodology; it is
-not detailed here.
+samples. The beta contains the methodology; it is not detailed
+here and will keep expanding.
 
 ## Other demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 
-Interested in the complete version? Open an issue in this repository.
+Interested in the beta? Open an issue in this repository.
 
 ## License
 
