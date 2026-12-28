@@ -1,0 +1,7 @@
+target/
+__pycache__/
+.venv/
+.ruff_cache/
+*.lock
+!Cargo.lock
+!uv.lock
