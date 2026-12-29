@@ -41,8 +41,8 @@ posterior de recuperación, 5/5 tests y la misma salida de demo.
   gestor de inventario con historial de movimientos, solo std.
   Ejecutar: `cargo test --release`.
 
-Cada muestra incluye un informe (`INFORME.md`) con sus cifras y
-límites.
+Cada muestra incluye un informe en español (`INFORME.md`) y en
+inglés (`REPORT.md`) con sus cifras y límites.
 
 ## También probado por otro agente
 
