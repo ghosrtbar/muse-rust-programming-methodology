@@ -20,8 +20,9 @@ en verde no evita ninguna de las dos cosas.
 |---|---|---|---|
 | Gestor de tareas | CLI + JSON | 5/5 | 20 procesos × 5 rondas sin pérdida de datos; salida de la demo idéntica tras los cambios |
 | Analizador de logs | procesamiento de datos | 18/18 | 2 M de líneas en 0,35 s con 11 MiB; salida idéntica en la versión final (−5,2 % de líneas) |
+| Gestor de inventario | CLI + JSON + historial | 10/10 | la revisión halló 10 grupos de fallos reales (dos de seguridad) en código con tests en verde; misma salida de demo tras corregir; 10 000 productos listados en ~37 ms |
 
-En ambos casos la revisión encontró fallos reales en código cuyos
+En los tres casos la revisión encontró fallos reales en código cuyos
 tests ya estaban en verde, y el resultado medido se mantuvo.
 
 Ejemplo antes/después (gestor): 444 líneas / 4 tests en la primera versión
@@ -36,6 +37,9 @@ posterior de recuperación, 5/5 tests y la misma salida de demo.
 - [`samples/prueba-analizador-logs`](samples/prueba-analizador-logs)
   — analizador de logs, solo std. Ejecutar: `cargo test --release`
   y `cargo run --release -- ejemplo.log`.
+- [`samples/gestor-inventario`](samples/gestor-inventario) —
+  gestor de inventario con historial de movimientos, solo std.
+  Ejecutar: `cargo test --release`.
 
 Cada muestra incluye un informe (`INFORME.md`) con sus cifras y
 límites.
@@ -51,9 +55,8 @@ límites.
 
 ## Demostración frente a la beta
 
-Esta demo muestra el problema, resultados y dos
-muestras ejecutables. La beta contiene la metodología; no se detalla aquí
-y seguirá expandiéndose.
+Esta demo muestra el problema, resultados y tres
+muestras ejecutables. La beta contiene la metodología. Está organizada por función —la metodología explica, el proceso ejecuta, los criterios evalúan— con paquetes separados y autónomos por idioma. No se detalla aquí y seguirá expandiéndose.
 
 ## Otras demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
