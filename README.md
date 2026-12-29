@@ -37,8 +37,8 @@ improvement, 5/5 tests and the same demo output.
   inventory manager with movement history, std only.
   Run: `cargo test --release`.
 
-Each sample includes a report (`INFORME.md`, in Spanish) with its
-figures and limits.
+Each sample includes a report in English (`REPORT.md`) and in
+Spanish (`INFORME.md`) with its figures and limits.
 
 ## Also tested by another agent
 
