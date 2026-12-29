@@ -40,6 +40,13 @@ improvement, 5/5 tests and the same demo output.
 Each sample includes a report (`INFORME.md`, in Spanish) with its
 figures and limits.
 
+## Also tested by another agent
+
+The written process was applied by Claude, a different agent, to a
+new CSV inspector program: 11/11 tests, 1,000,000 rows measured, 4
+real failures found and fixed, limitations declared in its own
+report. See the [central repository](https://github.com/ghosrtbar/muse-programming-methodology/tree/main/claude-tests).
+
 ## Limitations, honestly
 
 - Review does not replace fuzzing, human review or testing in the
