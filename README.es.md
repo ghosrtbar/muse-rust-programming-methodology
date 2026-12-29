@@ -44,6 +44,13 @@ posterior de recuperación, 5/5 tests y la misma salida de demo.
 Cada muestra incluye un informe (`INFORME.md`) con sus cifras y
 límites.
 
+## También probado por otro agente
+
+El proceso escrito lo aplicó Claude, otro agente, a un inspector de
+CSV nuevo: 11/11 pruebas, 1.000.000 de filas medidas, 4 fallos
+reales hallados y corregidos, limitaciones declaradas en su propio
+informe. Mira el [repositorio central](https://github.com/ghosrtbar/muse-programming-methodology/tree/main/claude-tests).
+
 ## Limitaciones, con honestidad
 
 - La revisión no sustituye fuzzing, revisión humana ni pruebas en
