@@ -17,8 +17,9 @@ that was already approved. Green tests prevent neither failure.
 |---|---|---|---|
 | Task manager | CLI + JSON | 5/5 | 20 processes × 5 rounds with no data loss; demo output identical after the changes |
 | Log analyzer | data processing | 18/18 | 2M lines in 0.35 s using 11 MiB; identical output in the final version (−5.2% lines) |
+| Inventory manager | CLI + JSON + history | 10/10 | review found 10 groups of real failures (two security) in green-tested code; same demo output after fixes; 10,000 products listed in ~37 ms |
 
-In both cases the review found real failures in code whose tests
+In all three cases the review found real failures in code whose tests
 were already green, and the measured result was preserved.
 
 Before/after example (task manager): 444 lines / 4 tests in the first version →
@@ -32,6 +33,9 @@ improvement, 5/5 tests and the same demo output.
 - [`samples/prueba-analizador-logs`](samples/prueba-analizador-logs)
   — log analyzer, std only. Run: `cargo test --release`, then
   `cargo run --release -- ejemplo.log`.
+- [`samples/gestor-inventario`](samples/gestor-inventario) —
+  inventory manager with movement history, std only.
+  Run: `cargo test --release`.
 
 Each sample includes a report (`INFORME.md`, in Spanish) with its
 figures and limits.
@@ -46,9 +50,8 @@ figures and limits.
 
 ## Demo vs. beta
 
-This demo shows the problem, results and two runnable
-samples. The beta contains the methodology; it is not detailed
-here and will keep expanding.
+This demo shows the problem, results and three runnable
+samples. The beta contains the methodology. It is organized by function — methodology explains, process executes, criteria evaluate — with separate, self-contained packages per language. It is not detailed here and will keep expanding.
 
 ## Other demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
