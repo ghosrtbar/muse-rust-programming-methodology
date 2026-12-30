@@ -15,6 +15,40 @@ Cada paquete es autónomo: metodología (explica), proceso (ejecuta),
 criterios base (evalúan) y dos skills de apoyo, más los resultados
 medidos.
 
+## Cómo instalarla
+
+No hay instalador, cuenta ni clave API. Descarga el paquete base de
+arriba en tu idioma y descomprímelo. Después dale la carpeta
+descomprimida a tu agente de IA — o colócala donde tu agente carga
+sus skills — y apúntalo al `LEEME.md` que trae dentro. Solo necesitas un agente que pueda leer archivos; el toolchain de
+Rust hace falta para los proyectos que construyas, no para el
+paquete en sí.
+Los nombres internos de carpeta están en español en ambos paquetes.
+
+En uso: lee `metodología/` una vez, ejecuta `proceso/` en cada
+proyecto pequeño y revisa `complemento/` (criterios base) antes de
+entregar.
+
+## Qué proyectos cubre
+
+Proyectos pequeños, de un solo propósito y un solo usuario, ejecutados
+en local: herramientas de línea de comandos, analizadores de CSV y de
+logs, utilidades de archivos, generadores de reportes (incluido
+Excel) y scripts y automatizaciones pequeñas. Los resultados medidos
+de abajo son ejemplos de ese tamaño.
+
+## Límites
+
+La edición base no está hecha para trabajo de mayor riesgo: pagos,
+sistemas multiusuario o en tiempo real, datos sensibles, exposición
+pública en internet, ni sistemas críticos de archivos grandes,
+búsqueda, mensajería o recuperación. Su revisión es básica por
+diseño: no es una auditoría profunda ni validación independiente.
+Los resultados se midieron en los proyectos concretos nombrados aquí;
+tus resultados variarán y no se promete ningún resultado. Si un
+proyecto crece hacia alguna de las áreas de mayor riesgo de arriba,
+ya superó la edición base.
+
 ## El problema
 
 El código generado por IA suele funcionar en el camino feliz y fallar
@@ -45,10 +79,10 @@ riesgo (pagos, multiusuario, tiempo real, archivos grandes, búsqueda,
 mensajería, recuperación) y criterios completos por fase. Esas partes
 no se detallan aquí.
 
-
 La edición completa sigue en **beta**: no está incluida en este
-repositorio y aún no está disponible públicamente. Este repositorio
-publica solo la edición base.
+repositorio y aún no está disponible públicamente. Todavía no hay
+fecha de lanzamiento ni precio anunciados para ella. Este
+repositorio publica solo la edición base.
 
 ## Otras ediciones base
 
