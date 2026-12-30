@@ -1,78 +1,57 @@
-# Muse Rust Programming Methodology — Demostración
+# Muse Programación Rust — Edición Base
 
 [English](README.md)
 
-Metodología de trabajo para un agente de IA que programa en Rust.
-Este repositorio es una demostración: muestra el problema y
-resultados medibles con proyectos de muestra ejecutables.
-La beta no está incluida.
+La edición base de una metodología de programación para un agente de
+IA en Rust, para proyectos pequeños. Es usable tal como está
+publicada: descarga un paquete y dáselo a tu agente.
+
+## Descarga el paquete base
+
+- Español: [`base/skill-rust-base-español.zip`](base/skill-rust-base-español.zip)
+- English: [`base/skill-rust-base-english.zip`](base/skill-rust-base-english.zip)
+
+Cada paquete es autónomo: metodología (explica), proceso (ejecuta),
+criterios base (evalúan) y dos skills de apoyo, más los resultados
+medidos.
 
 ## El problema
 
-El código generado por IA suele funcionar en el caso feliz y
-fallar en las fronteras. Además, cada «mejora» posterior puede
-cambiar en silencio un resultado ya aprobado. Que los tests estén
-en verde no evita ninguna de las dos cosas.
+El código generado por IA suele funcionar en el camino feliz y fallar
+en los bordes. Las «mejoras» posteriores también pueden cambiar en
+silencio un resultado ya aprobado. Los tests verdes no evitan ninguno
+de los dos fallos.
 
-## Resultados medibles
+## Resultados medidos con la edición base
 
-| Caso incluido | Tipo | Tests | Resultado |
-|---|---|---|---|
-| Gestor de tareas | CLI + JSON | 5/5 | 20 procesos × 5 rondas sin pérdida de datos; salida de la demo idéntica tras los cambios |
-| Analizador de logs | procesamiento de datos | 18/18 | 2 M de líneas en 0,35 s con 11 MiB; salida idéntica en la versión final (−5,2 % de líneas) |
-| Gestor de inventario | CLI + JSON + historial | 10/10 | la revisión halló 10 grupos de fallos reales (dos de seguridad) en código con tests en verde; misma salida de demo tras corregir; 10 000 productos listados en ~37 ms |
+| Proyecto construido con la base | Tests | Resultado |
+|---|---|---|
+| Analizador de gastos (CLI CSV) | 11/11, clippy limpio | 100.000 filas en 0,093 s mediana, 24,1 MiB RSS; la revisión básica halló rechazo de BOM, desbordamiento con total negativo y `--help` como error |
 
-En los tres casos la revisión encontró fallos reales en código cuyos
-tests ya estaban en verde, y el resultado medido se mantuvo.
+En todos los casos la primera versión se conservó con huella, la
+revisión básica halló fallos reales en código con tests ya verdes y la
+salida de ejemplo se verificó idéntica tras las correcciones. Los
+límites están declarados en cada informe; no se promete ningún
+resultado.
 
-Ejemplo antes/después (gestor): 444 líneas / 4 tests en la primera versión
-→ 529 tras la revisión → 522 en la versión ajustada → 547 con una mejora
-posterior de recuperación, 5/5 tests y la misma salida de demo.
+## Base vs. edición completa
 
-## Proyectos de muestra
+La base cubre construir, medir, una revisión básica y entregar con
+límites declarados, para proyectos pequeños. La edición completa
+agrega lo que la base deja fuera a propósito: auditoría profunda con
+baterías de ataque, segunda ronda de revisión en contexto fresco,
+validación independiente, módulos por disparador para trabajo de mayor
+riesgo (pagos, multiusuario, tiempo real, archivos grandes, búsqueda,
+mensajería, recuperación) y criterios completos por fase. Esas partes
+no se detallan aquí.
 
-- [`samples/gestor-tareas`](samples/gestor-tareas) — gestor de
-  tareas, solo std, cero dependencias. Ejecutar:
-  `cargo test --release`.
-- [`samples/prueba-analizador-logs`](samples/prueba-analizador-logs)
-  — analizador de logs, solo std. Ejecutar: `cargo test --release`
-  y `cargo run --release -- ejemplo.log`.
-- [`samples/gestor-inventario`](samples/gestor-inventario) —
-  gestor de inventario con historial de movimientos, solo std.
-  Ejecutar: `cargo test --release`.
+## Otras ediciones base
 
-Cada muestra incluye un informe en español (`INFORME.md`) y en
-inglés (`REPORT.md`) con sus cifras y límites.
-
-## También probado por otro agente
-
-El proceso escrito lo aplicó Claude, otro agente, a un inspector de
-CSV nuevo: 11/11 pruebas, 1.000.000 de filas medidas, 4 fallos
-reales hallados y corregidos, limitaciones declaradas en su propio
-informe. Mira el [repositorio central](https://github.com/ghosrtbar/muse-programming-methodology/tree/main/claude-tests).
-
-## Limitaciones, con honestidad
-
-- La revisión no sustituye fuzzing, revisión humana ni pruebas en
-  el entorno real.
-- Aplicar el proceso entero a un programa trivial puede ser
-  sobrecoste.
-- Comparar resultados exige una salida determinista o comparable.
-- No garantiza rendimiento ni ausencia de fallos.
-
-## Demostración frente a la beta
-
-Esta demo muestra el problema, resultados y tres
-muestras ejecutables. La beta contiene la metodología. Está organizada por función —la metodología explica, el proceso ejecuta, los criterios evalúan— con paquetes separados y autónomos por idioma. No se detalla aquí y seguirá expandiéndose.
-
-## Otras demos
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
-
-La beta: próximamente.
+- [Repositorio central](https://github.com/ghosrtbar/muse-programming-methodology)
 
 ## Licencia
 
-No se concede licencia sobre esta demostración: todos los
-derechos reservados.
+No se concede licencia: todos los derechos reservados.
