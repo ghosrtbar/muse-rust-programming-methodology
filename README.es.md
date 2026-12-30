@@ -45,6 +45,11 @@ riesgo (pagos, multiusuario, tiempo real, archivos grandes, búsqueda,
 mensajería, recuperación) y criterios completos por fase. Esas partes
 no se detallan aquí.
 
+
+La edición completa sigue en **beta**: no está incluida en este
+repositorio y aún no está disponible públicamente. Este repositorio
+publica solo la edición base.
+
 ## Otras ediciones base
 
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
@@ -52,6 +57,14 @@ no se detallan aquí.
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 - [Repositorio central](https://github.com/ghosrtbar/muse-programming-methodology)
 
-## Licencia
+## Licencia y uso
 
-No se concede licencia: todos los derechos reservados.
+La **edición base publicada aquí es de uso libre**: puedes
+descargarla, usarla en tus propios proyectos (incluidos los
+comerciales) y copiarla o adaptarla para tu propio uso. No puedes
+vender ni redistribuir el paquete base en sí, ni presentarlo como
+obra tuya. Se ofrece tal cual, sin garantía.
+
+La edición completa, que sigue en beta, no está incluida aquí y este
+repositorio no concede derechos sobre ella: todos los derechos de la
+edición completa están reservados.
