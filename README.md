@@ -42,6 +42,11 @@ trigger-loaded modules for higher-risk work (payments, multi-user,
 real time, large files, search, messaging, recovery) and complete
 criteria per phase. Those parts are not detailed here.
 
+
+The complete edition is currently in **beta**: it is not included in
+this repository and is not publicly available yet. This repository
+publishes only the base edition.
+
 ## Other base editions
 
 - [Rust](https://github.com/ghosrtbar/muse-rust-programming-methodology)
@@ -49,6 +54,14 @@ criteria per phase. Those parts are not detailed here.
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 - [Central repository](https://github.com/ghosrtbar/muse-programming-methodology)
 
-## License
+## License and use
 
-No license is granted: all rights reserved.
+The **base edition published here is free to use**: you may download
+it, use it in your own projects (including commercial ones), and copy
+or adapt it for your own use. You may not sell or redistribute the
+base package itself, or present it as your own work. It is provided
+as is, without warranty.
+
+The complete edition, currently in beta, is not included here and no
+rights to it are granted by this repository: all rights to the
+complete edition are reserved.
