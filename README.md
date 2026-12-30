@@ -2,6 +2,8 @@
 
 [Español](README.es.md)
 
+**Version:** Base Edition 1.0.0 (2026-12-30)
+
 The base edition of a working programming methodology for an AI agent
 in Rust, for small projects. It is usable as published: download
 a package below and give it to your agent.
@@ -83,6 +85,24 @@ only the base edition.
 - [Python 3.13](https://github.com/ghosrtbar/muse-python-313-programming-methodology)
 - [Python 3.14](https://github.com/ghosrtbar/muse-python-314-programming-methodology)
 - [Central repository](https://github.com/ghosrtbar/muse-programming-methodology)
+
+## Version, support and feedback
+
+**Current version: Base Edition 1.0.0** (2026-12-30). When the base
+package changes, the version number increases here, so this line
+tells you whether your copy is current.
+
+**No support is promised.** ghostbar and Shadow do not offer
+individual support, response times, or fixes for specific projects.
+The base edition is provided as is, for you to use with your own
+agent.
+
+**Improvements from people who try it are welcome** and will be
+considered for future versions. If you test it, open a GitHub Issue
+in this repository saying which language and version you used, which
+agent, what kind of small project, what happened and what you
+expected. Do not include personal data, credentials or private code.
+Not every suggestion will be adopted, and no timeline is promised.
 
 ## License and use
 
