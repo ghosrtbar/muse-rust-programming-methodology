@@ -2,7 +2,7 @@
 
 [Español](README.es.md)
 
-**Version:** Base Edition 1.0.0 (2026-12-30)
+**Version:** Base Edition 1.0.1 (2026-12-31)
 
 The base edition of a working programming methodology for an AI agent
 in Rust, for small projects. It is usable as published: download
@@ -106,7 +106,9 @@ Not every suggestion will be adopted, and no timeline is promised.
 
 ## License and use
 
-The **base edition published here is free to use**: you may download
+Full terms: [LICENSE](LICENSE) · [LICENSE.es.md](LICENSE.es.md)
+
+The **base edition published here is free of charge to use (not open source)**: you may download
 it, use it in your own projects (including commercial ones), and copy
 or adapt it for your own use. You may not sell or redistribute the
 base package itself, or present it as your own work. It is provided
