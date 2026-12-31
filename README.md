@@ -115,3 +115,5 @@ as is, without warranty.
 The complete edition, currently in beta, is not included here and no
 rights to it are granted by this repository: all rights to the
 complete edition are reserved.
+
+[Technical article](articulo-tecnico/en/article.md)
