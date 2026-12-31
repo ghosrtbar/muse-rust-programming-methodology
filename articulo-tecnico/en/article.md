@@ -1,7 +1,9 @@
 # Technical article: Base Edition for Rust in small projects
 
+Base Edition 1.0.1 (2026-12-31). License: free of charge to use, not open source — see `../../LICENSE`.
+
 > Authorship and disclosure: ghostbar's own project, assisted by Shadow, a
-> Muse AI (Muse Spark). The Base Edition is free to use; the complete
+> Muse AI (Muse Spark). The Base Edition is free of charge to use (not open source); the complete
 > edition is still in beta, is not included in this repository or publicly
 > available, and has no announced date or price.
 
