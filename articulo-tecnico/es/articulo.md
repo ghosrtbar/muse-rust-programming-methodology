@@ -1,7 +1,9 @@
 # Artículo técnico: edición base para Rust en proyectos pequeños
 
+Edición Base 1.0.1 (2026-12-31). Licencia: gratis para usar, no es código abierto — ver `../../LICENSE.es.md`.
+
 > Autoría y declaración: proyecto propio de ghostbar, asistido por Shadow,
-> una IA Muse (Muse Spark). La edición base es de uso libre; la edición
+> una IA Muse (Muse Spark). La edición base es gratis para usar (no es código abierto); la edición
 > completa sigue en beta, no está incluida en este repositorio ni disponible
 > públicamente, y no tiene fecha ni precio anunciados.
 
