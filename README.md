@@ -88,7 +88,7 @@ only the base edition.
 
 ## Version, support and feedback
 
-**Current version: Base Edition 1.0.0** (2026-12-30). When the base
+**Current version: Base Edition 1.0.1** (2026-12-31). When the base
 package changes, the version number increases here, so this line
 tells you whether your copy is current.
 
