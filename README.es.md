@@ -123,3 +123,5 @@ obra tuya. Se ofrece tal cual, sin garantía.
 La edición completa, que sigue en beta, no está incluida aquí y este
 repositorio no concede derechos sobre ella: todos los derechos de la
 edición completa están reservados.
+
+[Artículo técnico](articulo-tecnico/es/articulo.md)
