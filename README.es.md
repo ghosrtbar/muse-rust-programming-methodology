@@ -95,7 +95,7 @@ repositorio publica solo la edición base.
 
 ## Versión, soporte y comentarios
 
-**Versión actual: Edición Base 1.0.0** (2026-12-30). Cuando el
+**Versión actual: Edición Base 1.0.1** (2026-12-31). Cuando el
 paquete base cambie, el número de versión aumentará aquí, así esta
 línea te dice si tu copia está al día.
 
