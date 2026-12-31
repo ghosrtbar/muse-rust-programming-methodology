@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-**Versión:** Edición Base 1.0.0 (2026-12-30)
+**Versión:** Edición Base 1.0.1 (2026-12-31)
 
 La edición base de una metodología de programación para un agente de
 IA en Rust, para proyectos pequeños. Es usable tal como está
@@ -114,7 +114,9 @@ plazo.
 
 ## Licencia y uso
 
-La **edición base publicada aquí es de uso libre**: puedes
+Términos completos: [LICENSE](LICENSE) · [LICENSE.es.md](LICENSE.es.md)
+
+La **edición base publicada aquí es gratis para usar (no es código abierto)**: puedes
 descargarla, usarla en tus propios proyectos (incluidos los
 comerciales) y copiarla o adaptarla para tu propio uso. No puedes
 vender ni redistribuir el paquete base en sí, ni presentarlo como
